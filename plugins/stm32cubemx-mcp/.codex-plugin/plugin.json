@@ -1,0 +1,40 @@
+{
+  "name": "stm32cubemx-mcp",
+  "version": "0.3.1+codex.20260921225356",
+  "description": "Create, inspect, validate, and generate STM32CubeMX projects from Codex.",
+  "author": {
+    "name": "stm32cubemx-mcp contributors",
+    "url": "https://github.com/jameszx12"
+  },
+  "homepage": "https://github.com/jameszx12/stm32cubemx-mcp#readme",
+  "repository": "https://github.com/jameszx12/stm32cubemx-mcp",
+  "license": "MIT",
+  "keywords": [
+    "stm32",
+    "stm32cubemx",
+    "embedded",
+    "ioc",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "STM32CubeMX MCP",
+    "shortDescription": "Inspect, plan, validate, and generate STM32 projects.",
+    "longDescription": "Connect Codex to a local STM32CubeMX installation. Create and inspect IOC files, preview pin changes, validate configurations, and generate STM32CubeIDE projects.",
+    "developerName": "stm32cubemx-mcp contributors",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/jameszx12/stm32cubemx-mcp",
+    "defaultPrompt": [
+      "Inspect my STM32 IOC file and explain its configuration.",
+      "Create a validated IOC file for my STM32 board.",
+      "Plan a safe STM32 pin and peripheral change.",
+      "Validate and generate my STM32CubeIDE project."
+    ],
+    "brandColor": "#03234B"
+  }
+}
